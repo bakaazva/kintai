@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kintai"
+version = "0.1.0"
+description = "依存ライブラリ不要の、シンプルで堅牢なコマンドライン勤怠管理システム"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["attendance", "timesheet", "勤怠管理", "cli", "sqlite"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+]
+
+[project.scripts]
+kintai = "kintai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
